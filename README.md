@@ -11,7 +11,7 @@ A full-stack Learning Management System built with Node.js, Express.js, React.js
 - **File Upload**: Support for uploading course materials (PDF, DOC files)
 - **Modern UI**: Responsive and user-friendly interface built with Material-UI
 
-## Tech Stack
+## Tech Stack Used
 
 ### Backend
 - Node.js
